@@ -32,7 +32,7 @@ Building the world's only on-chain TCG price oracle — a Japanese two-sided dea
 |:--:|:--:|:--:|
 | **The Syndicate** — every loot drop priced by the oracle | **The Society** — minted souls, blockchain keeps score | **Card pages** — last-published USD forecast, labelled frozen since 2026-09-07 |
 
-| [![Sports movers board — calibrated 7-day player bands](assets/sports-board.png)](https://oracle.the-undesirables.com/sports) | [![Player risk pages — headshot, grades, bands, on-chain verify](assets/player-page.png)](https://oracle.the-undesirables.com/player/mlb/681393) |
+| [![Sports movers board — calibrated 7-day player bands](assets/sports-board.png)](https://oracle.the-undesirables.com/sports) | [![Player risk pages — headshot, grades, bands, on-chain verify](assets/player-page.png)](https://oracle.the-undesirables.com/sports) |
 |:--:|:--:|
 | **Sports movers** *(new — in validation)* — hot players, calibrated bands | **Player pages** — every stat band verifiable against the on-chain panel |
 
@@ -132,15 +132,15 @@ flowchart LR
 
 | | Project | What It Does |
 |:---:|---------|-------------|
-| 🔌 | **[ElizaOS Plugin](https://github.com/sailorpepe/plugin-undesirables)** | Personality-as-Code for ElizaOS agents · 26 skills · live Japanese board + sports context · npm v2.7.2 |
-| ⚡ | **[x402 Oracle API](https://github.com/sailorpepe/undesirables-x402-server)** | Every endpoint free — pay-per-call paused 2026-10-02 (GET / is authoritative for the live count) · graded-slab loan terms · Japanese board summary · sports movers · UNDSR mint-tx builder · x402 rail installed, settles in USDC (Base or Solana) or USDG when re-enabled (Robinhood Chain) · x402 Bazaar-listed |
-| 🛠️ | **[MCP Server](https://github.com/sailorpepe/undesirables-mcp-server)** | The TCG Oracle over stdio — the same tools the hosted endpoint serves (`tools/list` is authoritative), no keys · `undesirables-agent-kit` = the 34-tool local kit · [PyPI](https://pypi.org/project/undesirables-mcp-server/) |
+| 🔌 | **[ElizaOS Plugin](https://www.npmjs.com/package/plugin-undesirables)** | Personality-as-Code for ElizaOS agents · 26 skills · live Japanese board + sports context · npm v2.7.2 |
+| ⚡ | **[x402 Oracle API](https://oracle.the-undesirables.com/docs)** | Every endpoint free — pay-per-call paused 2026-10-02 (GET / is authoritative for the live count) · graded-slab loan terms · Japanese board summary · sports movers · UNDSR mint-tx builder · x402 rail installed, settles in USDC (Base or Solana) or USDG when re-enabled (Robinhood Chain) · x402 Bazaar-listed |
+| 🛠️ | **[MCP Server](https://pypi.org/project/undesirables-mcp-server/)** | The TCG Oracle over stdio — the same tools the hosted endpoint serves (`tools/list` is authoritative), no keys · `undesirables-agent-kit` = the 34-tool local kit · [PyPI](https://pypi.org/project/undesirables-mcp-server/) |
 | 🏟️ | **Sports oracle** *(beta — in validation)* | Calibrated 7-day player stat forecasts for 24K+ athletes (MLB live; NFL/NHL/NBA/college activate with their seasons) · every day's full stat panel merkle-committed on-chain since July · bands validated daily out-of-sample, and only validated stats are served · [movers board](https://oracle.the-undesirables.com/sports) |
 | 📡 | **Technocore proof feed** | The only independently verifiable price feed on [technocore.chat](https://technocore.chat) (the Flop Network agent layer): signed daily Merkle roots in owned room `/r/d-undsr-oracle`, checkable against the Base + LiteForge contracts above |
 | 🔗 | **[LitVM MCP](https://github.com/sailorpepe/litvm-tcg-oracle-mcp)** | MCP for on-chain prices · Merkle-verified · hosted at litvm.the-undesirables.com/mcp · PyPI |
-| 🔮 | **[WebMCP](https://github.com/sailorpepe/tcg-oracle-webmcp)** | Browser-native AI agent tools · 9 tools via navigator.modelContext · zero API keys |
-| 📊 | **[Widget](https://github.com/sailorpepe/tcg-oracle-widget)** | Embeddable price cards · 4 skins · sparklines · graded premiums · one `<script>` tag |
-| 🎴 | **[TCG Plugin](https://github.com/sailorpepe/elizaos-tcg-oracle-plugin)** | Standalone ElizaOS plugin — search, Japanese board, sports board, graded loan preview · npm v2.0.2 |
+| 🔮 | **[WebMCP](https://oracle.the-undesirables.com/static/tcg-oracle-webmcp.js)** | Browser-native AI agent tools · 9 tools via navigator.modelContext · zero API keys |
+| 📊 | **Widget** | Embeddable price cards · 4 skins · sparklines · graded premiums · one `<script>` tag |
+| 🎴 | **[TCG Plugin](https://www.npmjs.com/package/@undesirables/plugin-tcg-oracle)** | Standalone ElizaOS plugin — search, Japanese board, sports board, graded loan preview · npm v2.0.2 |
 
 ---
 
@@ -148,8 +148,8 @@ flowchart LR
 
 | App | Description | Stack |
 |-----|-------------|-------|
-| **[Undesirables Desktop](https://github.com/sailorpepe/undesirables-desktop)** | Full desktop app — TCG analytics, NFT generation, UNDSR slab renderer | Tauri v2, Rust, React |
-| **[TCG Oracle App](https://github.com/sailorpepe/tcg-oracle-app)** | Cross-platform TCG market intelligence — price analytics, graded asks, Vault portfolio tracking | React Native, Expo |
+| **Undesirables Desktop** | Full desktop app — TCG analytics, NFT generation, UNDSR slab renderer | Tauri v2, Rust, React |
+| **TCG Oracle App** | Cross-platform TCG market intelligence — price analytics, graded asks, Vault portfolio tracking | React Native, Expo |
 
 ---
 
