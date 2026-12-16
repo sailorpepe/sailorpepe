@@ -170,8 +170,8 @@ flowchart LR
 456K+    Products indexed across 25+ TCG games
 30M+     Price history data points
 290K+    Products in the Merkle proof tree (USD frozen at 2026-09-07, roots on Base + LiteForge)
-376,730  Japanese-print cards priced daily across 24 games
-172,405  of those carrying BOTH an ask and a dealer buyback bid
+376,828  Japanese-print cards priced daily across 24 games
+172,525  of those carrying BOTH an ask and a dealer buyback bid
 13,332   Predictions locked in the latest weekly soul cohort (whole 4,444-soul family)
 819      Calls graded per weekly cohort into write-once on-chain results roots
 273      Souls competing on the public leaderboard
