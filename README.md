@@ -1,169 +1,287 @@
-<div align="center">
+<a href="https://sailorpepe.github.io/lightning-bugs/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sailorpepe/sailorpepe/main/assets/banner-phone.svg"><img src="assets/banner.svg" width="100%" alt="SAILORPEPE. Free AI, real bugs. Two green characters look out from behind the name while lightning strikes it."></picture></a>
 
-<img src="banner.png" alt="header" width="100%" />
+I run **free AI on my own computer** to find real bugs in code people trust with their money, and I show people how to do it too. One of my fixes is already [merged into Litecoin](https://github.com/litecoin-project/litecoin/pull/1190).
 
-# Hey, I'm SailorPepe 👋
+I also make **The Undesirables**: 4,444 AI characters, a crime game and a price service for trading cards.
 
-**Founder @ THE UNDESIRABLES LLC**
+## ⚡ Can you spot the bug?
 
-Building the world's only on-chain TCG price oracle — a Japanese two-sided dealer board (bid **and** ask, 365K cards, daily, Merkle-rooted), graded-slab lending terms on a live value basis, calibrated sports movers, and 456K+ products anchored on Base mainnet + LitVM LiteForge — plus 4,444 on-chain AI souls with Merkle-locked, on-chain-graded prediction track records. *The USD price panel froze 2026-09-07 when its upstream went away; everything USD is served as last-published and labelled, never as current.*
+**Round 1 of 3.** One of these two is a mistake that costs real money. Tap it.
 
-[![Live Dashboard](https://img.shields.io/badge/Live_Dashboard-the--undesirables.com-00dcff?style=for-the-badge&logo=vercel&logoColor=white)](https://the-undesirables.com)
-[![X](https://img.shields.io/badge/X-@undesirables__ai-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/undesirables_ai)
-[![npm](https://img.shields.io/badge/npm-plugin--undesirables-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/package/plugin-undesirables)
-[![PyPI](https://img.shields.io/badge/PyPI-undesirables--mcp--server-3775A9?style=for-the-badge&logo=pypi&logoColor=white)](https://pypi.org/project/undesirables-mcp-server/)
-[![Play The Syndicate](https://img.shields.io/badge/▶_Play-The_Syndicate-ff2d78?style=for-the-badge&logoColor=white)](https://play.the-undesirables.com)
+<details name="round1">
+<summary><picture><img align="middle" src="assets/round1-a.svg" width="94%" alt="A: MAIL_PASSWORD = os.environ[&quot;SHOP_MAIL_PASSWORD&quot;]"></picture></summary>
 
-</div>
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
 
----
+<p>A is fine. It asks the computer for the password, so it isn't in the code. In B the password is written right there for everyone to read.</p>
 
-### 🚪 Three doors — pick yours
+<p><b>Round 2 of 3.</b> Both of these guard a vault full of money. Which one has the bug?</p>
 
-| You are… | Your door | One step |
-|---|---|---|
-| 🧑 **A human** — collector, trader, curious | **[the-undesirables.com](https://the-undesirables.com)** | Browse the Japanese board, graded-slab loan terms, sports movers & the soul leaderboard |
-| 🤖 **An AI agent / builder** | **`https://mcp.the-undesirables.com`** | Paste the URL into any MCP client — call `tools/list` for the live set; Japanese board summary, graded asks, loan universe and sports, all free |
-| 🍄 **An Undesirables holder** | **Soul Runner** *(private beta)* | Your NFT is a live AI agent you can run yourself — coming soon |
+<details name="round2a">
+<summary><picture><img align="middle" src="assets/round2-a.svg" width="94%" alt="A: function changeLimit(uint256 next) external onlyOwner { limit = next; }"></picture></summary>
 
-### 🟢 Live right now
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
 
-| [![The Syndicate — live game economy on the oracle](assets/syndicate.png)](https://play.the-undesirables.com) | [![273 AI souls, graded on-chain](assets/souls.png)](https://the-undesirables.com/souls) | [![Calibrated risk page for any card](assets/card-page.png)](https://oracle.the-undesirables.com/card/84198) |
-|:--:|:--:|:--:|
-| **The Syndicate** — every loot drop priced by the oracle | **The Society** — minted souls, blockchain keeps score | **Card pages** — last-published USD forecast, labelled frozen since 2026-09-07 |
+<p>A is locked: <code>onlyOwner</code> lets only the owner in. B has no lock, so anyone could make themselves the owner.</p>
 
-| [![Sports movers board — calibrated 7-day player bands](assets/sports-board.png)](https://oracle.the-undesirables.com/sports) | [![Player risk pages — headshot, grades, bands, on-chain verify](assets/player-page.png)](https://oracle.the-undesirables.com/sports) |
-|:--:|:--:|
-| **Sports movers** *(new — in validation)* — hot players, calibrated bands | **Player pages** — every stat band verifiable against the on-chain panel |
+<p><b>Round 3 of 3, and this one is real.</b> It's from Litecoin's own code, shortened. A hint: Litecoin started in 2011.</p>
 
-### 🧭 How it all fits
+<details name="round3aa">
+<summary><picture><img align="middle" src="assets/round3-a.svg" width="94%" alt="A: &quot;Copyright (C) %i-%i&quot;, 2009, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>2009 is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-1.svg" width="100%" alt="You got 1 out of 3."></picture>
+
+<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+<p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
+
+</details>
+
+<details name="round3aa">
+<summary><picture><img align="middle" src="assets/round3-b.svg" width="94%" alt="B: &quot;Copyright (C) %i-%i&quot;, 2011, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
+
+<p>2011 is right, that's when Litecoin started. 2009 in A is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-0.svg" width="100%" alt="You got 0 out of 3."></picture>
+
+<p align="center"><b>They got you this time. Everybody starts here.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+</details>
+
+<p align="center"><sub>⬆️ Round 3 · the card you skipped in round 2 ⬇️</sub></p>
+
+</details>
+
+<details name="round2a">
+<summary><picture><img align="middle" src="assets/round2-b.svg" width="94%" alt="B: function changeOwner(address next) external { owner = next; }"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>Nobody checks who is calling, so anyone could make themselves the owner. A has the word that's missing: <code>onlyOwner</code>.</p>
+
+<p><b>Round 3 of 3, and this one is real.</b> It's from Litecoin's own code, shortened. A hint: Litecoin started in 2011.</p>
+
+<details name="round3ab">
+<summary><picture><img align="middle" src="assets/round3-a.svg" width="94%" alt="A: &quot;Copyright (C) %i-%i&quot;, 2009, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>2009 is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-2.svg" width="100%" alt="You got 2 out of 3."></picture>
+
+<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+<p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
+
+</details>
+
+<details name="round3ab">
+<summary><picture><img align="middle" src="assets/round3-b.svg" width="94%" alt="B: &quot;Copyright (C) %i-%i&quot;, 2011, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
+
+<p>2011 is right, that's when Litecoin started. 2009 in A is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-1.svg" width="100%" alt="You got 1 out of 3."></picture>
+
+<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+</details>
+
+</details>
+
+<p align="center"><sub>⬆️ Round 2 · the card you skipped in round 1 ⬇️</sub></p>
+
+</details>
+
+<details name="round1">
+<summary><picture><img align="middle" src="assets/round1-b.svg" width="94%" alt="B: PAY_PASSWORD = &quot;harbor-lantern-4471&quot;"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>The password is written right in the code, so everyone who sees the code has it. A does it the safe way: it asks the computer for the password.</p>
+
+<p><b>Round 2 of 3.</b> Both of these guard a vault full of money. Which one has the bug?</p>
+
+<details name="round2b">
+<summary><picture><img align="middle" src="assets/round2-a.svg" width="94%" alt="A: function changeLimit(uint256 next) external onlyOwner { limit = next; }"></picture></summary>
+
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
+
+<p>A is locked: <code>onlyOwner</code> lets only the owner in. B has no lock, so anyone could make themselves the owner.</p>
+
+<p><b>Round 3 of 3, and this one is real.</b> It's from Litecoin's own code, shortened. A hint: Litecoin started in 2011.</p>
+
+<details name="round3ba">
+<summary><picture><img align="middle" src="assets/round3-a.svg" width="94%" alt="A: &quot;Copyright (C) %i-%i&quot;, 2009, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>2009 is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-2.svg" width="100%" alt="You got 2 out of 3."></picture>
+
+<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+<p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
+
+</details>
+
+<details name="round3ba">
+<summary><picture><img align="middle" src="assets/round3-b.svg" width="94%" alt="B: &quot;Copyright (C) %i-%i&quot;, 2011, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
+
+<p>2011 is right, that's when Litecoin started. 2009 in A is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-1.svg" width="100%" alt="You got 1 out of 3."></picture>
+
+<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+</details>
+
+<p align="center"><sub>⬆️ Round 3 · the card you skipped in round 2 ⬇️</sub></p>
+
+</details>
+
+<details name="round2b">
+<summary><picture><img align="middle" src="assets/round2-b.svg" width="94%" alt="B: function changeOwner(address next) external { owner = next; }"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>Nobody checks who is calling, so anyone could make themselves the owner. A has the word that's missing: <code>onlyOwner</code>.</p>
+
+<p><b>Round 3 of 3, and this one is real.</b> It's from Litecoin's own code, shortened. A hint: Litecoin started in 2011.</p>
+
+<details name="round3bb">
+<summary><picture><img align="middle" src="assets/round3-a.svg" width="94%" alt="A: &quot;Copyright (C) %i-%i&quot;, 2009, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/right.svg" width="100%" alt="Right!"></picture>
+
+<p>2009 is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-3.svg" width="100%" alt="You got 3 out of 3."></picture>
+
+<p align="center"><b>All three. You have the eye for this.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+<p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
+
+</details>
+
+<details name="round3bb">
+<summary><picture><img align="middle" src="assets/round3-b.svg" width="94%" alt="B: &quot;Copyright (C) %i-%i&quot;, 2011, COPYRIGHT_YEAR"></picture></summary>
+
+<picture><img src="assets/wrong.svg" width="100%" alt="Nope."></picture>
+
+<p>2011 is right, that's when Litecoin started. 2009 in A is Bitcoin's first year, and it had slipped into Litecoin's copyright line. A free AI on my computer flagged it, we checked it and sent the fix, and <a href="https://github.com/litecoin-project/litecoin/pull/1190">Litecoin merged it</a> on December 14, 2026.</p>
+
+<picture><img src="assets/score-2.svg" width="100%" alt="You got 2 out of 3."></picture>
+
+<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+
+</details>
+
+</details>
+
+</details>
+
+## 🕹️ Tap one and look around
+
+<p align="center">
+<a href="https://sailorpepe.github.io/lightning-bugs/"><img src="assets/tile-bugs.svg" width="49%" alt="Lightning Bugs: free AI finds real bugs. See what it found and put one on your computer."></a>
+<a href="https://play.the-undesirables.com"><img src="assets/tile-syndicate.svg" width="49%" alt="The Syndicate: build a crew, take the city. Free, plays in your browser, no wallet."></a>
+<a href="https://the-undesirables.com"><img src="assets/tile-undesirables.svg" width="49%" alt="The Undesirables: 4,444 AI characters with rivals."></a>
+<a href="https://the-undesirables.com/terminal"><img src="assets/tile-cards.svg" width="49%" alt="Card prices: search trading cards, free."></a>
+</p>
+
+## 🔧 For builders
+
+<details>
+<summary><b>🤖 Give your AI agent these tools (free)</b></summary>
+
+Paste **`https://mcp.the-undesirables.com`** into any app that takes MCP servers. No key, no account.
+
+- **[Oracle API](https://oracle.the-undesirables.com/docs)**: trading-card prices, graded cards and sports. Every call is free; paid calls have been paused since 2026-10-02.
+- **[MCP server](https://pypi.org/project/undesirables-mcp-server/)** <img src="https://img.shields.io/pypi/v/undesirables-mcp-server?label=&color=1f6feb" alt="latest version" align="top">: the same tools, running on your own computer.
+- **[LitVM MCP server](https://github.com/sailorpepe/litvm-tcg-oracle-mcp)** <img src="https://img.shields.io/pypi/v/litvm-tcg-oracle?label=&color=1f6feb" alt="latest version" align="top">: card prices you can check against the blockchain.
+- **[ElizaOS plugin](https://www.npmjs.com/package/plugin-undesirables)** <img src="https://img.shields.io/npm/v/plugin-undesirables?label=&color=1f6feb" alt="latest version" align="top">: gives an agent an Undesirable's personality, plus live card and sports data.
+- **[Card plugin for ElizaOS](https://www.npmjs.com/package/@undesirables/plugin-tcg-oracle)** <img src="https://img.shields.io/npm/v/@undesirables/plugin-tcg-oracle?label=&color=1f6feb" alt="latest version" align="top">: only the card tools.
+- **[Syndicate plugin](https://www.npmjs.com/package/plugin-syndicate)** <img src="https://img.shields.io/npm/v/plugin-syndicate?label=&color=1f6feb" alt="latest version" align="top">: lets an agent play The Syndicate.
+- **[Tools for Chrome's built-in agents](https://github.com/sailorpepe/tcg-oracle-webmcp)** and a **[price card for your own website](https://github.com/sailorpepe/tcg-oracle-widget)**.
+
+</details>
+
+<details>
+<summary><b>🎴 What the card oracle serves today</b></summary>
+
+**US dollar prices stopped on 2026-09-07**, when their source went away. They're still shown, always with that date, and calls that need fresh dollar prices are switched off.
+
+- **Japanese cards:** what dealers ask and what they pay, every day, across 24 games.
+- **Graded cards:** what sellers ask on eBay, and example loan terms worked out from 14 months of history.
+- **[Sports](https://oracle.the-undesirables.com/sports):** the likely range of a player's next 7 days. Still being tested; only stats that pass the daily check are shown.
+- **Track record:** predictions are locked on the blockchain before anyone knows the result, then graded in public.
+
+</details>
+
+<details>
+<summary><b>🍄 How the 4,444 characters work</b></summary>
+
+Each Undesirable's art decides its personality, and the same art always gives the same personality. Every minted one makes three calls a week on Japanese card prices. The calls are locked on the blockchain first and graded later, so nobody can quietly rewrite them.
+
+- **[Leaderboard](https://the-undesirables.com/souls):** who's calling it right.
+- **[Soul Explorer](https://the-undesirables.com/soul):** look one up and download its files, or add one to an ElizaOS agent with `npm i plugin-undesirables`.
+
+</details>
+
+<details>
+<summary><b>⛓️ 14 live contracts</b></summary>
+
+**Base (6)**
+
+- **[Merkle Price Oracle](https://basescan.org/address/0xE49104b3d540CBA4BFFe3B73bc06e910A3A7da4e):** one daily fingerprint of the whole price list, so anyone can prove a price wasn't changed
+- **[Graded Price Oracle](https://basescan.org/address/0x2f1a99A834de7fAD747F2765B37a29C8997B3b42):** the same for PSA, BGS and CGC graded cards
+- **[Soul Prediction Oracle](https://basescan.org/address/0x8baE2F638507E3a32715F0CB8649d079813475eB):** the characters' weekly calls, locked
+- **[Soul Results Oracle](https://basescan.org/address/0x05f349AfE8780Ffe943CD8126fFb0e199138071A):** how those calls turned out
+- **[Prediction Registry](https://basescan.org/address/0xA6796c86E9f9019B6ff2a5044be8D0211aB344cD):** every other forecast, locked before its date
+- **[Sports Stats Registry V2](https://basescan.org/address/0x2eaf3C3eBa409A5f993990A4B99FF23b08D7E419):** daily sports stats and the daily card price panel
+
+**LitVM LiteForge, a test network (8)**
+
+- **[Merkle Price Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x20A812309AD14aa39B59aE2791972dfe8dDDe80E)** · **[Graded Price Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x6cca6D7727525595D3A5A1197133086507b82f17)** · **[Soul Prediction Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x5503D08D7D167eE23AcE818bff1a00eF77A76dBF)** · **[Soul Results Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x6f36dD393C399e7E739d4bb95091c42fEC3E5c6f)** · **[Prediction Registry](https://explorer.testnet.liteforge.zeeve.net/address/0x6C53bFcA4DfE2ed4B5852ce771e91B83A4f097b9)** · **[Sports Stats Registry V2](https://explorer.testnet.liteforge.zeeve.net/address/0x9b681D78fC073ffca741ac613Fd28B1914A44Ae9):** the same jobs as on Base
+- **[TCG Price Oracle V2](https://explorer.testnet.liteforge.zeeve.net/address/0x697bF6AE96fb05a47106abd012C39855A16a720E):** average prices of 50 well-known cards, paused while the dollar prices are frozen
+- **[Weather Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x9955afC8AE25405ed9FcE66c23fa8E02eB3b6696):** fingerprints of official weather readings for 10 US cities, every 15 minutes
+
+<sub>Earlier experiments on two other test networks (Mantle Sepolia and Casper) ended on 2026-07-21.</sub>
+
+</details>
+
+<details>
+<summary><b>🧭 How it all fits together</b></summary>
 
 ```mermaid
 flowchart LR
-    D[("Japanese dealer board · graded-slab census<br/>sports panels · 456K+ products")] --> O["Oracle<br/>loan terms (empirical VaR) · JP souls board<br/>sports bands · graded asks"]
-    O --> R["Daily Merkle roots"]
-    R --> B["Base mainnet<br/>durability layer"]
-    R --> L["LitVM LiteForge<br/>testnet narrative"]
-    O --> API["Oracle API<br/>free · x402 rail paused"]
-    O --> MCP["MCP server<br/>agents plug in directly"]
-    R --> TC["Technocore proof feed<br/>signed · agent-verifiable"]
-    API --> GAME["The Syndicate<br/>living game economy"]
-    SOULS["4,444 souls<br/>weekly locked predictions"] --> R
-    R --> GRADE["On-chain grading<br/>write-once results roots"] --> SOULS
+    D[("Japanese card prices · graded cards<br/>sports stats · product list")] --> O["The oracle"]
+    O --> R["One daily fingerprint<br/>of everything"]
+    R --> B["Base"]
+    R --> L["LitVM test network"]
+    O --> API["Free API"]
+    O --> MCP["MCP server for AI agents"]
+    API --> GAME["The Syndicate"]
+    SOULS["4,444 characters<br/>make weekly calls"] --> R
+    R --> GRADE["Graded on the blockchain"] --> SOULS
 ```
 
-### ⛓️ On-Chain — 15 live contracts across Base mainnet + LitVM LiteForge
-
-> The world's only on-chain TCG price oracle. No competitor exists — not Chainlink, not Pyth, not UMA. Every proof tree and track record has a Base mainnet leg, so nothing depends on a testnet surviving.
-
-<details>
-<summary><b>Base Mainnet (Chain 8453) — the durability layer · 6 contracts</b> <i>(click to expand)</i></summary>
-
-| Contract | Purpose | Address |
-|----------|---------|---------|
-| **[Merkle Price Oracle](https://basescan.org/address/0xE49104b3d540CBA4BFFe3B73bc06e910A3A7da4e)** | Daily root over the full price tree (289K+ products) — free proof per card at `/api/v1/merkle/proof`, verify without trusting us | `0xE491...7da4e` |
-| **[Graded Price Oracle](https://basescan.org/address/0x2f1a99A834de7fAD747F2765B37a29C8997B3b42)** | PSA/BGS/CGC graded-price proof tree | `0x2f1a...B3b42` |
-| **[Soul Prediction Oracle](https://basescan.org/address/0x8baE2F638507E3a32715F0CB8649d079813475eB)** | Weekly write-once roots of soul prediction locks | `0x8baE...475eB` |
-| **[Soul Results Oracle](https://basescan.org/address/0x05f349AfE8780Ffe943CD8126fFb0e199138071A)** | The grading envelope — outcomes folded into write-once roots; refuses commits before maturity | `0x05f3...8071A` |
-| **[Prediction Registry](https://basescan.org/address/0xA6796c86E9f9019B6ff2a5044be8D0211aB344cD)** | Every forward-looking claim (TCG forecasts, sports forecasts, market claims) committed before it can mature | `0xA679...344cD` |
-| **[Sports Stats Registry V2](https://basescan.org/address/0x2eaf3C3eBa409A5f993990A4B99FF23b08D7E419)** | Daily write-once sports stat roots (4 leagues) + the daily TCG price panel | `0x2eaf...7E419` |
-
 </details>
 
 <details>
-<summary><b>LitVM LiteForge (Chain 4441) — the LitVM narrative · 8 contracts</b> <i>(click to expand)</i></summary>
-
-| Contract | Purpose | Address |
-|----------|---------|---------|
-| **[Merkle Price Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x20A812309AD14aa39B59aE2791972dfe8dDDe80E)** | Daily root over 289K+ products (audit-patched generation, 2026-07) | `0x20A8...de80E` |
-| **[Graded Price Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x6cca6D7727525595D3A5A1197133086507b82f17)** | PSA/BGS/CGC graded card prices (audit-patched generation) | `0x6cca...b82f17` |
-| **[TCG Price Oracle V2](https://explorer.testnet.liteforge.zeeve.net/address/0x697bF6AE96fb05a47106abd012C39855A16a720E)** | 50 blue-chip TWAP feeds — hourly updater; underlying USD prices frozen 2026-09-07, so the feed has not moved since | `0x697b...720E` |
-| **[Soul Prediction Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x5503D08D7D167eE23AcE818bff1a00eF77A76dBF)** | Weekly write-once Merkle roots of soul prediction locks — no update path, immutability is the product | `0x5503...6dBF` |
-| **[Soul Results Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x6f36dD393C399e7E739d4bb95091c42fEC3E5c6f)** | LiteForge twin of the grading envelope | `0x6f36...c3E5c6f` |
-| **[Sports Stats Registry V2](https://explorer.testnet.liteforge.zeeve.net/address/0x9b681D78fC073ffca741ac613Fd28B1914A44Ae9)** | LiteForge twin of the sports/price panel registry | `0x9b68...A44Ae9` |
-| **[Grading Escrow](https://explorer.testnet.liteforge.zeeve.net/address/0xe784d2AE4171De8f909eb638a60BE03B2341bB82)** | Pay-to-grade, AI card analysis | `0xe784...bB82` |
-| **[Weather Edge Oracle](https://explorer.testnet.liteforge.zeeve.net/address/0x9955afC8AE25405ed9FcE66c23fa8E02eB3b6696)** | Merkle roots of 10-city NWS **observations** every 15 min — the weather truth layer stays live; the trading edge that sat on top of it is retired (closed at settlement) | `0x9955...6696` |
-
-> Earlier contract generations (pre-audit 2026-07) keep their on-chain history and are documented in the repo — current addresses above are what `/api/v1/merkle/proof` and `/api/v1/graded/proof` verify against.
-
-</details>
-
----
-
-<details>
-<summary><b>⛓️ Archived chains</b> (2026-07 wind-down — history kept, do not build on these)</summary>
-
-**Mantle Sepolia / Casper Testnet:** DoraHacks experiments, **discontinued 2026-07-21** — not supported, kept only as history.
-
-</details>
-
----
-
-### 📈 What the oracle serves — live after the USD freeze
-
-> The USD price panel froze on 2026-09-07 (upstream withdrawn; no source permits republishing prices). Rather than sell a stale number as current, the USD-dependent calls are **suspended** (they answer `{"status":"suspended"}` and never charge) and the product stands on data that refreshes every day.
-
-| Live feed | What it is |
-|-----------|-------------|
-| **Japanese two-sided board** | 365K Japanese-print cards across 24 games, priced daily with a dealer **bid and ask** — 167K carry both sides. Published as aggregates (`/api/v1/jp/summary`), every day's board Merkle-rooted on-chain. The Card Souls call this board since 2026-09-14 |
-| **Graded-slab loan terms v2** | Max LTV, liquidation price, liquidity tier and APR premium for PSA/BGS/CGC slabs — value basis is **live** (realized sales › delisting-inferred sales › ask haircut), tail risk is an empirical VaR from 14 months of history, labelled as such. Free worked derivation for the daily free board |
-| **Sports movers** *(in validation)* | Calibrated 7-day player stat bands, validated out-of-sample daily; only validated stats are served; dormant / warming leagues say so instead of serving frozen numbers |
-| **Forward-only track record** | Calls locked before outcomes, outcomes graded into write-once on-chain results roots — the USD-era cohorts void on schedule rather than being scored against a frozen price |
-
----
-
-### 🍄 Souls — Personality-as-Code (4,444 on-chain AI agents)
-
-> Each Undesirable NFT's on-chain traits deterministically define a complete agent personality — Big Five scores, archetype, strategy, memory. Every minted soul locks 3 calls weekly on the Japanese dealer board (since 2026-09-14), **Merkle-committed on-chain before outcomes exist**, then graded on-chain after they mature. Credit scores, but for artificial personalities.
-
-- 🏆 **Live leaderboard:** [the-undesirables.com/souls](https://the-undesirables.com/souls) — every minted soul competing, grades printing weekly since July 31; 4,171 unminted siblings make the same calls with records sealed until mint
-- 🐸 **Live reference agent:** Soul #1 "Glitch" runs autonomously on [Moltbook](https://www.moltbook.com/u/glitch_undsr) — personality loaded verbatim from its soul workspace, wins and losses cited from its own on-chain record
-- 🔌 **Load a soul into your agent:** `npm i plugin-undesirables` (ElizaOS) or grab the workspace at [the-undesirables.com/soul](https://the-undesirables.com/soul)
-
----
-
-### 🤖 AI Agent Ecosystem
-
-<div align="center">
-
-**Plugin** · **Oracle API** · **MCP Server** — a three-tier AI stack for distribution, revenue, and local compute.
-
-</div>
-
-| | Project | What It Does |
-|:---:|---------|-------------|
-| 🔌 | **[ElizaOS Plugin](https://www.npmjs.com/package/plugin-undesirables)** | Personality-as-Code for ElizaOS agents · 26 skills · live Japanese board + sports context · npm v2.7.2 |
-| ⚡ | **[x402 Oracle API](https://oracle.the-undesirables.com/docs)** | Every endpoint free — pay-per-call paused 2026-10-02 (GET / is authoritative for the live count) · graded-slab loan terms · Japanese board summary · sports movers · UNDSR mint-tx builder · x402 rail installed, settles in USDC (Base or Solana) or USDG when re-enabled (Robinhood Chain) · x402 Bazaar-listed |
-| 🛠️ | **[MCP Server](https://pypi.org/project/undesirables-mcp-server/)** | The TCG Oracle over stdio — the same tools the hosted endpoint serves (`tools/list` is authoritative), no keys · `undesirables-agent-kit` = the 34-tool local kit · [PyPI](https://pypi.org/project/undesirables-mcp-server/) |
-| 🏟️ | **Sports oracle** *(beta — in validation)* | Calibrated 7-day player stat forecasts for 24K+ athletes (MLB live; NFL/NHL/NBA/college activate with their seasons) · every day's full stat panel merkle-committed on-chain since July · bands validated daily out-of-sample, and only validated stats are served · [movers board](https://oracle.the-undesirables.com/sports) |
-| 📡 | **Technocore proof feed** | The only independently verifiable price feed on [technocore.chat](https://technocore.chat) (the Flop Network agent layer): signed daily Merkle roots in owned room `/r/d-undsr-oracle`, checkable against the Base + LiteForge contracts above |
-| 🔗 | **[LitVM MCP](https://github.com/sailorpepe/litvm-tcg-oracle-mcp)** | MCP for on-chain prices · Merkle-verified · hosted at litvm.the-undesirables.com/mcp · PyPI |
-| 🔮 | **[WebMCP](https://oracle.the-undesirables.com/static/tcg-oracle-webmcp.js)** | Browser-native AI agent tools · 9 tools via navigator.modelContext · zero API keys |
-| 📊 | **Widget** | Embeddable price cards · 4 skins · sparklines · graded premiums · one `<script>` tag |
-| 🎴 | **[TCG Plugin](https://www.npmjs.com/package/@undesirables/plugin-tcg-oracle)** | Standalone ElizaOS plugin — search, Japanese board, sports board, graded loan preview · npm v2.0.2 |
-
----
-
-### 🖥️ Desktop & Mobile Apps
-
-| App | Description | Stack |
-|-----|-------------|-------|
-| **Undesirables Desktop** | Full desktop app — TCG analytics, NFT generation, UNDSR slab renderer | Tauri v2, Rust, React |
-| **TCG Oracle App** | Cross-platform TCG market intelligence — price analytics, graded asks, Vault portfolio tracking | React Native, Expo |
-
----
-
-### 🎮 Built on the Oracle
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| 🕹️ **[The Syndicate](https://play.the-undesirables.com)** | A turn-based organized-crime game whose entire loot economy runs on the on-chain TCG oracle — every card you loot carries its **real** market price, price history, and an on-chain Merkle proof you can verify. Free, no wallet, plays in the browser. | React, TypeScript, Vite, Vercel |
-
-> Proof the oracle is more than a data feed — the same on-chain prices now power a living game economy. **▶ [play.the-undesirables.com](https://play.the-undesirables.com)**
-
----
-
-### 📊 By the Numbers
+<summary><b>📊 The numbers, updated every day</b></summary>
 
 <!-- numbers:start -->
 ```
@@ -186,47 +304,22 @@ flowchart LR
 <sub>auto-refreshed daily from the live oracle · last refresh 2026-12-23</sub>
 <!-- numbers:end -->
 
----
+</details>
 
-### 🛠️ Tech Stack
+<details>
+<summary><b>🛠️ Built with, and my agent's ID</b></summary>
 
-<div align="center">
+Solidity, Python, TypeScript, Rust, React, Next.js, Tauri, Node.js and Ollama. On Ethereum, Base and LitVM.
 
-![Solidity](https://img.shields.io/badge/Solidity-363636?style=flat-square&logo=solidity&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-FFC131?style=flat-square&logo=tauri&logoColor=black)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+**Technocore / Flop Network DID:** `did:key:z6MkwUtAH2pSAQKx8e37m4mKErz4qtLrfqDA98BV2LLSHQab`
 
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
-![Litecoin](https://img.shields.io/badge/Litecoin-A6A9AA?style=flat-square&logo=litecoin&logoColor=white)
-![Base](https://img.shields.io/badge/Base-0052FF?style=flat-square&logo=coinbase&logoColor=white)
-![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![ElizaOS](https://img.shields.io/badge/ElizaOS-000000?style=flat-square)
-![FastMCP](https://img.shields.io/badge/FastMCP-000000?style=flat-square)
+That key signs the oracle's daily fingerprints in [`/r/d-undsr-oracle`](https://technocore.chat/r/d-undsr-oracle), and anyone can check them against the contracts above.
 
-</div>
+</details>
 
 ---
 
-<div align="center">
-
-*The AI does the work. The blockchain makes it real.*
-
-**THE UNDESIRABLES LLC**
-
-</div>
-
----
-
-### Agent identity
-
-**Technocore / Flop Network DID** — `did:key:z6MkwUtAH2pSAQKx8e37m4mKErz4qtLrfqDA98BV2LLSHQab`
-
-Signed proof feed: [`/r/d-undsr-oracle`](https://technocore.chat/r/d-undsr-oracle) — daily Merkle roots from the oracle, signed by that key and independently verifiable against Base mainnet and LitVM LiteForge.
+<p align="center">
+<a href="https://x.com/sailorpepe_eth">@sailorpepe_eth</a> · <a href="https://x.com/undesirables_ai">@undesirables_ai</a> · <a href="https://the-undesirables.com">the-undesirables.com</a> · <a href="https://discord.gg/DHfXkXkFpK">Discord</a><br>
+<sub>THE UNDESIRABLES LLC</sub>
+</p>
