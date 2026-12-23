@@ -61,7 +61,14 @@ def mcp_tool_count(url="https://mcp.the-undesirables.com"):
         return None
 
 
+def last_tool_count(readme):
+    """The tool count already in the README, for days when the live check fails. Never a guess."""
+    m = re.search(r"^(\d+)\s+MCP oracle tools", readme, re.M)
+    return int(m.group(1)) if m else None
+
+
 def main():
+    readme = open("README.md").read()
     root = get_json("https://oracle.the-undesirables.com/")
     sr = get_json("https://oracle.the-undesirables.com/api/v1/soul-rating")
 
@@ -77,7 +84,7 @@ def main():
         mix_txt = f"all {free} free — pay-per-call paused{since}{susp_txt}"
     else:
         mix_txt = f"{free} free, {paid} paid{susp_txt}"
-    tools = mcp_tool_count()
+    tools = mcp_tool_count() or last_tool_count(readme)
     proof_n = int(eth_call("0x9b9d326d", "0xE49104b3d540CBA4BFFe3B73bc06e910A3A7da4e"), 16)
     rated = len(sr.get("rated") or [])
     lock_n = (sr.get("latest_lock") or {}).get("n_predictions")
@@ -85,9 +92,10 @@ def main():
     # Panel freshness comes from the oracle itself (root -> "panels"), never
     # hard-coded here. The USD feed froze on 2026-09-07 while several surfaces
     # went on advertising "daily", which is exactly what this avoids repeating.
-    # width matches the other rows in the block; if the handshake fails we keep
-    # the previous number rather than publish a guess
-    tools_txt = f"{tools:<9}" if tools else "27       "
+    if not tools:
+        print("no tool count, neither live nor in the README — leaving README untouched")
+        return
+    tools_txt = f"{tools:<9}"   # width matches the other rows in the block
     panels = root.get("panels") or {}
     usd = panels.get("usd") or {}
     jp = panels.get("japanese") or {}
@@ -124,9 +132,11 @@ def main():
 <sub>auto-refreshed daily from the live oracle · last refresh {date.today().isoformat()}</sub>
 <!-- numbers:end -->"""
 
-    readme = open("README.md").read()
-    new = re.sub(r"<!-- numbers:start -->.*?<!-- numbers:end -->", block,
-                 readme, count=1, flags=re.S)
+    new, found = re.subn(r"<!-- numbers:start -->.*?<!-- numbers:end -->", lambda _: block,
+                         readme, count=1, flags=re.S)
+    if not found:
+        print("the numbers:start / numbers:end markers are missing from README.md — nothing was updated")
+        sys.exit(1)
     if new == readme:
         print("no change")
         return
