@@ -2,7 +2,7 @@
 
 I run **free AI on my own computer** to find real bugs in code people trust with their money, and I show people how to do it too. One of my fixes is already [merged into Litecoin](https://github.com/litecoin-project/litecoin/pull/1190).
 
-I also make **The Undesirables**: 4,444 AI characters, a crime game and a price service for trading cards.
+I also make iPhone apps: **[Ledger](https://sailorpepe.github.io/ledger-work-log/)**, a work log for anyone paid by the hour, and **[Midnight Loop](https://sailorpepe.github.io/midnight-loop/)**, Chicago's trains as lights. And there's **The Undesirables**: 4,444 AI characters, a crime game and a price service for trading cards.
 
 ## ⚡ Can you spot the bug?
 
@@ -35,7 +35,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-1.svg" width="100%" alt="You got 1 out of 3."></picture>
 
-<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 <p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
 
@@ -50,7 +50,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-0.svg" width="100%" alt="You got 0 out of 3."></picture>
 
-<p align="center"><b>They got you this time. Everybody starts here.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>They got you this time. Everybody starts here.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 </details>
 
@@ -76,7 +76,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-2.svg" width="100%" alt="You got 2 out of 3."></picture>
 
-<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 <p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
 
@@ -91,7 +91,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-1.svg" width="100%" alt="You got 1 out of 3."></picture>
 
-<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 </details>
 
@@ -128,7 +128,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-2.svg" width="100%" alt="You got 2 out of 3."></picture>
 
-<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 <p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
 
@@ -143,7 +143,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-1.svg" width="100%" alt="You got 1 out of 3."></picture>
 
-<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>One down. They hide well.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 </details>
 
@@ -169,7 +169,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-3.svg" width="100%" alt="You got 3 out of 3."></picture>
 
-<p align="center"><b>All three. You have the eye for this.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>All three. You have the eye for this.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 <p align="center"><sub>⬆️ Your score · the card you skipped in round 3 ⬇️</sub></p>
 
@@ -184,7 +184,7 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <picture><img src="assets/score-2.svg" width="100%" alt="You got 2 out of 3."></picture>
 
-<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a><br><sub>To play again, reload the page.</sub></p>
+<p align="center"><b>Nice. One got away.</b><br><a href="https://sailorpepe.github.io/lightning-bugs/start/">Put a free AI on your own computer</a> · <a href="https://sailorpepe.github.io/lightning-bugs/play/">Play the big round</a> · <a href="https://sailorpepe.github.io/lightning-bugs/locks/">Break a lock yourself</a><br><sub>To play again, reload the page.</sub></p>
 
 </details>
 
@@ -196,6 +196,8 @@ I also make **The Undesirables**: 4,444 AI characters, a crime game and a price 
 
 <p align="center">
 <a href="https://sailorpepe.github.io/lightning-bugs/"><img src="assets/tile-bugs.svg" width="49%" alt="Lightning Bugs: free AI finds real bugs. See what it found and put one on your computer."></a>
+<a href="https://sailorpepe.github.io/midnight-loop/"><img src="assets/tile-loop.svg" width="49%" alt="Midnight Loop: Chicago's trains, as lights. An iPhone app. Watch it, and play with the board."></a>
+<a href="https://sailorpepe.github.io/ledger-work-log/"><img src="assets/tile-ledger.svg" width="49%" alt="Ledger: a work log for anyone paid by the hour. Were you paid right? An iPhone app."></a>
 <a href="https://play.the-undesirables.com"><img src="assets/tile-syndicate.svg" width="49%" alt="The Syndicate: build a crew, take the city. Free, plays in your browser, no wallet."></a>
 <a href="https://the-undesirables.com"><img src="assets/tile-undesirables.svg" width="49%" alt="The Undesirables: 4,444 AI characters with rivals."></a>
 <a href="https://the-undesirables.com/terminal"><img src="assets/tile-cards.svg" width="49%" alt="Card prices: search trading cards, free."></a>
@@ -309,7 +311,7 @@ flowchart LR
 <details>
 <summary><b>🛠️ Built with, and my agent's ID</b></summary>
 
-Solidity, Python, TypeScript, Rust, React, Next.js, Tauri, Node.js and Ollama. On Ethereum, Base and LitVM.
+Solidity, Python, TypeScript, Swift, Rust, React, Next.js, Tauri, Node.js and Ollama. On Ethereum, Base and LitVM.
 
 **Technocore / Flop Network DID:** `did:key:z6MkwUtAH2pSAQKx8e37m4mKErz4qtLrfqDA98BV2LLSHQab`
 
