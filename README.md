@@ -288,12 +288,12 @@ flowchart LR
 456K+    Products indexed across 25+ TCG games
 30M+     Price history data points
 290K+    Products in the Merkle proof tree (USD frozen at 2026-09-07, roots on Base + LiteForge)
-378,588  Japanese-print cards priced daily across 24 games
-174,626  of those carrying BOTH an ask and a dealer buyback bid
+377,833  Japanese-print cards priced daily across 24 games
+174,404  of those carrying BOTH an ask and a dealer buyback bid
 13,332   Predictions locked in the latest weekly soul cohort (whole 4,444-soul family)
-822      Calls graded per weekly cohort into write-once on-chain results roots
-274      Souls competing on the public leaderboard
-4,170    Sealed souls making the same calls, records hidden until mint
+828      Calls graded per weekly cohort into write-once on-chain results roots
+276      Souls competing on the public leaderboard
+4,168    Sealed souls making the same calls, records hidden until mint
 50       Blue-chip cards on the TWAP feed (USD frozen at 2026-09-07; the updater skips rather than re-push stale prices)
 47       API endpoints listed (all 47 free — pay-per-call paused since 2026-10-02, 7 suspended while the USD panel is frozen)
 25       MCP oracle tools (hosted endpoint + stdio package)
@@ -301,7 +301,7 @@ flowchart LR
 4,444    NFTs generated (ERC-721)
 94       Solidity test cases passing
 ```
-<sub>auto-refreshed daily from the live oracle · last refresh 2026-12-25</sub>
+<sub>auto-refreshed daily from the live oracle · last refresh 2026-12-26</sub>
 <!-- numbers:end -->
 
 </details>
