@@ -89,13 +89,13 @@ def main():
     rated = len(sr.get("rated") or [])
     lock_n = (sr.get("latest_lock") or {}).get("n_predictions")
     sealed = (sr.get("sealed_souls") or {}).get("count")
+    prices = get_json("https://oracle.the-undesirables.com/health").get("total_prices")
     # Panel freshness comes from the oracle itself (root -> "panels"), never
     # hard-coded here. The USD feed froze on 2026-09-07 while several surfaces
     # went on advertising "daily", which is exactly what this avoids repeating.
     if not tools:
         print("no tool count, neither live nor in the README — leaving README untouched")
         return
-    tools_txt = f"{tools:<9}"   # width matches the other rows in the block
     panels = root.get("panels") or {}
     usd = panels.get("usd") or {}
     jp = panels.get("japanese") or {}
@@ -107,27 +107,31 @@ def main():
         print("japanese panel figures came back empty — leaving README untouched")
         return
 
-    if not all([catalog, endpoints, proof_n, rated, lock_n, sealed]):
+    if not all([catalog, prices, endpoints, proof_n, rated, lock_n, sealed]):
         print("a live figure came back empty — leaving README untouched")
         return
 
+    rows = [
+        (f"{catalog:,}", "Products indexed across 25+ TCG games"),
+        (f"{prices:,}", f"Price history data points ({usd_state})"),
+        (f"{proof_n:,}", f"Products in the Merkle proof tree ({usd_state}, roots on Base + LiteForge)"),
+        (f"{jp_cards:,}", "Japanese-print cards priced daily across 24 games"),
+        (f"{jp_two:,}", "of those carrying BOTH an ask and a dealer buyback bid"),
+        (f"{lock_n:,}", "Predictions locked in the latest weekly soul cohort (whole 4,444-soul family)"),
+        (f"{rated * 3:,}", "Calls graded per weekly cohort into write-once on-chain results roots"),
+        (f"{rated:,}", "Souls competing on the public leaderboard"),
+        (f"{sealed:,}", "Sealed souls making the same calls, records hidden until mint"),
+        ("50", f"Blue-chip cards on the TWAP feed ({usd_state}; the updater skips rather than re-push stale prices)"),
+        (f"{endpoints}", f"API endpoints listed ({mix_txt})"),
+        (f"{tools}", "MCP oracle tools (hosted endpoint + stdio package)"),
+        ("26", "AI agent skills in the ElizaOS plugin, 9 of them with live data"),
+        ("4,444", "NFTs generated (ERC-721)"),
+        ("196", "Solidity test cases passing"),
+    ]
+    lines = "\n".join(f"{n:<13}{text}" for n, text in rows)
     block = f"""<!-- numbers:start -->
 ```
-{catalog // 1000}K+    Products indexed across 25+ TCG games
-30M+     Price history data points
-{proof_n // 1000}K+    Products in the Merkle proof tree ({usd_state}, roots on Base + LiteForge)
-{jp_cards:,}  Japanese-print cards priced daily across 24 games
-{jp_two:,}  of those carrying BOTH an ask and a dealer buyback bid
-{lock_n:,}   Predictions locked in the latest weekly soul cohort (whole 4,444-soul family)
-{rated * 3:,}      Calls graded per weekly cohort into write-once on-chain results roots
-{rated}      Souls competing on the public leaderboard
-{sealed:,}    Sealed souls making the same calls, records hidden until mint
-50       Blue-chip cards on the TWAP feed ({usd_state}; the updater skips rather than re-push stale prices)
-{endpoints}       API endpoints listed ({mix_txt})
-{tools_txt}MCP oracle tools (hosted endpoint + stdio package)
-24       Live-data AI agent skills
-4,444    NFTs generated (ERC-721)
-94       Solidity test cases passing
+{lines}
 ```
 <sub>auto-refreshed daily from the live oracle · last refresh {date.today().isoformat()}</sub>
 <!-- numbers:end -->"""
