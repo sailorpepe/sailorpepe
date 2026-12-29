@@ -4,6 +4,10 @@ I run **free AI on my own computer** to find real bugs in code people trust with
 
 I also make iPhone apps: **[Ledger](https://sailorpepe.github.io/ledger-work-log/)**, a work log for anyone paid by the hour, and **[Midnight Loop](https://sailorpepe.github.io/midnight-loop/)**, Chicago's trains as lights. And there's **The Undesirables**: 4,444 AI characters, a crime game and a price service for trading cards.
 
+**[Everything I built is on one page](https://sailorpepe.github.io/)**, like a character select screen. Tap it:
+
+<a href="https://sailorpepe.github.io/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sailorpepe/sailorpepe/main/assets/everything-phone.svg"><img src="assets/everything.svg" width="100%" alt="Everything I built: Midnight Loop, Ledger, Umbric, Lightning Bugs, Mushroom Oracle, The Undesirables, The Syndicate, Vessel and TCG Oracle."></picture></a>
+
 ## ⚡ Can you spot the bug?
 
 **Round 1 of 3.** One of these two is a mistake that costs real money. Tap it.
