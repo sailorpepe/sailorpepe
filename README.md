@@ -1,6 +1,6 @@
 <a href="https://sailorpepe.github.io/lightning-bugs/"><picture><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/sailorpepe/sailorpepe/main/assets/banner-phone.svg"><img src="assets/banner.svg" width="100%" alt="SAILORPEPE. Free AI, real bugs. Two green characters look out from behind the name while lightning strikes it."></picture></a>
 
-I run **free AI on my own computer** to find real bugs in code people trust with their money, and I show people how to do it too. Five of my fixes are already [merged into Litecoin](https://github.com/litecoin-project/litecoin/pulls?q=is%3Apr+is%3Amerged+author%3Asailorpepe).
+I run **free AI on my own computer** to find real bugs in code people trust with their money, and I show people how to do it too. Eight of my fixes are already [merged into Litecoin](https://github.com/litecoin-project/litecoin/pulls?q=is%3Apr+is%3Amerged+author%3Asailorpepe).
 
 I also make iPhone apps: **[Ledger](https://sailorpepe.github.io/ledger-work-log/)**, a work log for anyone paid by the hour, and **[Midnight Loop](https://sailorpepe.github.io/midnight-loop/)**, Chicago's trains as lights. And there's **The Undesirables**: 4,444 AI characters, a crime game and a price service for trading cards.
 
